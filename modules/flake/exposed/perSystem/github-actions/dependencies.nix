@@ -16,7 +16,7 @@ in
     installNixAction = "cachix/install-nix-action@8aa03977d8d733052d78f4e008a241fd1dbf36b3"; # v31.10.6"
     cachixActions = "cachix/cachix-action@982fc1dcbd6f7b2fc2fffb14df5755bd482f4a1d"; # v18
     createAppToken = "actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc"; # v3.4.0
-    renovatebotGithubAction = "renovatebot/github-action@6ade2f452bcca36cb9f578a9ca21cb1f16894fa5"; # v48.0.1
+    renovatebotGithubAction = "renovatebot/github-action@0f8f1d776438c9c3eac685549bef128e74fc332d"; # v48.0.2
     createPR = "peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1"; # v8.1.3
   };
 }
