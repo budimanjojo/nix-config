@@ -17,6 +17,6 @@ in
     cachixActions = "cachix/cachix-action@982fc1dcbd6f7b2fc2fffb14df5755bd482f4a1d"; # v18
     createAppToken = "actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc"; # v3.4.0
     renovatebotGithubAction = "renovatebot/github-action@cd01a7e29b5091242878d716318b19d554f7ee30"; # v48.0.3
-    createPR = "peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1"; # v8.1.3
+    createPR = "peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03"; # v8.1.4
   };
 }
