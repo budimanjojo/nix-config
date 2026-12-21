@@ -33,7 +33,7 @@ jobs:
           RENOVATE_PLATFORM: github
           RENOVATE_PLATFORM_COMMIT: "true"
         name: Run Renovate
-        uses: renovatebot/github-action@cd01a7e29b5091242878d716318b19d554f7ee30
+        uses: renovatebot/github-action@6207c0d561960041bfbfef7521f6603c895b286a
         with:
           token: ${{ steps.app-token.outputs.token }}
 name: Renovate
